@@ -1,0 +1,14 @@
+[
+    {
+        "title": "Finish python project",
+        "description": "complete to-do list",
+        "category": "work",
+        "completed": true
+    },
+    {
+        "title": "buy groceries",
+        "description": "milk, egg, vegetables",
+        "category": "personal",
+        "completed": false
+    }
+]
